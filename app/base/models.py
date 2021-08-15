@@ -1,6 +1,6 @@
 from bcrypt import gensalt, hashpw
 from flask_login import UserMixin
-from sqlalchemy import Binary, Column, Integer, String
+from sqlalchemy import LargeBinary as Binary, Column, Integer, String
 
 from app import db, login_manager
 
