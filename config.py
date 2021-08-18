@@ -24,11 +24,12 @@ class ProductionConfig(Config):
 
     # PostgreSQL database
     SQLALCHEMY_DATABASE_URI = 'postgresql://{}:{}@{}:{}/{}'.format(
-        environ.get('GENTELELLA_DATABASE_USER', 'gentelella'),
-        environ.get('GENTELELLA_DATABASE_PASSWORD', 'gentelella'),
-        environ.get('GENTELELLA_DATABASE_HOST', 'db'),
+        environ.get('GENTELELLA_DATABASE_USER', 'rwmzdumdefvkga'),
+        environ.get('GENTELELLA_DATABASE_PASSWORD',
+                    '054b830fae77381b34182b54d712ba96c8b5f1edc193bbdf32e778494e3a7f70'),
+        environ.get('GENTELELLA_DATABASE_HOST', 'ec2-54-147-93-73.compute-1.amazonaws.com'),
         environ.get('GENTELELLA_DATABASE_PORT', 5432),
-        environ.get('GENTELELLA_DATABASE_NAME', 'gentelella')
+        environ.get('GENTELELLA_DATABASE_NAME', 'de54sgghas869v')
     )
 
 
