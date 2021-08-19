@@ -1,7 +1,7 @@
 {
-  "name": "Flask-gentelella",
-  "version": "1.0.0",
-  "description": "A template integrating Gentelella with Flask",
+  "name": "iot-med-platform",
+  "version": "0.0.1",
+  "description": "Something related with IOT for everything",
   "scripts": {
     "lint": "eslint ."
   },
@@ -14,14 +14,16 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/rodrigoror/iot"
+    "url": "https://github.com/rodrigoror/iot-med-platform"
   },
   "keywords": [
     "node"
   ],
-  "author": "Antoine Fourmy",
+  "author": "Rodrigo Ramos",
   "contributors": [
-    "Antoine fourmy <antoine.fourmy@gmail.com>"
+    "Rodrigo Ramos <rodrigo@iotmed.com>",
+    "Tiago Andrade <tiago@iotmed.com>",
+    "Guilherme <guilherme@iotmed.com>"
   ],
   "license": "MIT"
 }
