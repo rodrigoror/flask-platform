@@ -1,25 +1,25 @@
-# Development instalments
+# Development installs
 
-## recomended tools for development
+### recomended tools for development
 
 - Visual Studio Code
 - Docker
 - Python
 
-## How to install
+### How to install
 
-- Environment for Devs
+## Environment for Devs
 
-# Linux
+### Linux
 
 sudo apt-get install python3-venv # If needed
 python3 -m venv env
 
-# macOS
+### macOS
 
 python3 -m venv env
 
-# Windows
+### Windows
 
 python -m venv env
 
@@ -33,7 +33,7 @@ python -m venv env
 
     sudo docker-compose pull && sudo docker-compose build && sudo docker-compose up -d
 
-### Complete tutorial with prerequirements: https://code.visualstudio.com/docs/python/tutorial-flask
+### Complete tutorial with the requirements: https://code.visualstudio.com/docs/python/tutorial-flask
 
 |             | status                                                                                                                                                                                                                                                                                                              |
 | ----------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
