@@ -2,9 +2,9 @@
 
 ### recomended tools for development
 
-- Visual Studio Code
-- Docker
-- Python
+Visual Studio Code
+Docker
+Python
 
 ### How to install
 
@@ -17,11 +17,11 @@ python3 -m venv env
 
 ### macOS
 
-python3 -m venv env
+    python3 -m venv env
 
 ### Windows
 
-python -m venv env
+    python -m venv env
 
 ### 1. python -m pip install flask
 
