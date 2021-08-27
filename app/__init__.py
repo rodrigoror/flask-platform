@@ -68,13 +68,21 @@ def apply_themes(app):
 
 
 def create_app(config, selenium=False):
+    print('CREATE_APP starts Flask')
     app = Flask(__name__, static_folder='base/static')
+    print('CREATE_APP starts config')
     app.config.from_object(config)
     if selenium:
         app.config['LOGIN_DISABLED'] = True
+    print('CREATE_APP starts register extensions')
     register_extensions(app)
+    print('CREATE_APP starts blueprints')
     register_blueprints(app)
+    print('CREATE_APP starts database')
     configure_database(app)
+    print('CREATE_APP starts logs')
     configure_logs(app)
+    print('CREATE_APP starts apply themes')
     apply_themes(app)
+    print('CREATE_APP returning')
     return app
