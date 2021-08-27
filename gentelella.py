@@ -8,9 +8,13 @@ from app import create_app, db
 get_config_mode = environ.get('GENTELELLA_CONFIG_MODE', 'Debug')
 
 try:
+    print(get_config_mode)
     config_mode = config_dict[get_config_mode.capitalize()]
+    print(config_mode)
 except KeyError:
-    exit('Error: Invalid GENTELELLA_CONFIG_MODE environment variable entry.')
+    message = 'Error: Invalid GENTELELLA_CONFIG_MODE environment variable entry.'
+    print(message)
+    exit(message)
 
 app = create_app(config_mode)
 Migrate(app, db)
