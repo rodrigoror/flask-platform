@@ -12,6 +12,7 @@ class Config(object):
     #    /static/<DEFAULT_THEME>/filename
     # DEFAULT_THEME = "themes/dark"
     DEFAULT_THEME = None
+    print('Config {}', SQLALCHEMY_DATABASE_URI)
 
 
 class ProductionConfig(Config):
@@ -31,10 +32,11 @@ class ProductionConfig(Config):
         environ.get('GENTELELLA_DATABASE_PORT', 5432),
         environ.get('GENTELELLA_DATABASE_NAME', 'de54sgghas869v')
     )
+    print('ProductionConfig {}', SQLALCHEMY_DATABASE_URI)
 
 
 class DebugConfig(Config):
-    DEBUG = True
+    DEBUG = False
 
 
 config_dict = {

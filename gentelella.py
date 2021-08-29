@@ -17,4 +17,5 @@ except KeyError:
     exit(message)
 
 app = create_app(config_mode)
-Migrate(app, db)
+print(Migrate(app, db))
+print('run all gentelella file')
