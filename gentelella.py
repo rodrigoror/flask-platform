@@ -17,6 +17,7 @@ except KeyError:
     exit(message)
 
 app = create_app(config_mode)
+print('Ran create_app {}')
 Migrate(app, db)
-print('run migrate {}', db.init_app)
-print('run all gentelella file')
+print('Ran migrate {}')
+print('Ran all gentelella file')
