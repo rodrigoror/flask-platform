@@ -10,8 +10,12 @@ login_manager = LoginManager()
 
 
 def register_extensions(app):
+    # FLASK_APP='app:create_app(args)'
+    print('Started register_extensions {}', app)
     db.init_app(app)
+    print('Run  db.init_app {}', db)
     login_manager.init_app(app)
+    print('Run login_manager.init_app {}', db)
 
 
 def register_blueprints(app):
@@ -69,7 +73,8 @@ def apply_themes(app):
 
 def create_app(config, selenium=False):
     print('CREATE_APP starts Flask')
-    app = Flask(__name__, static_folder='base/static')
+    #app = Flask(__name__, static_folder='base/static')
+    app = Flask(__name__)
     print('CREATE_APP starts config')
     app.config.from_object(config)
     if selenium:
