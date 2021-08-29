@@ -13,9 +13,9 @@ def register_extensions(app):
     # FLASK_APP='app:create_app(args)'
     print('Started register_extensions {}', app)
     db.init_app(app)
-    print('Run  db.init_app {}', db)
+    print('Ran  db.init_app {}', db)
     login_manager.init_app(app)
-    print('Run login_manager.init_app {}', db)
+    print('Ran login_manager.init_app {}', db)
 
 
 def register_blueprints(app):
@@ -25,13 +25,16 @@ def register_blueprints(app):
 
 
 def configure_database(app):
+    print('Ran configure_database {}', app)
 
     @app.before_first_request
     def initialize_database():
+        print('Ran initialize_database {}', db)
         db.create_all()
 
     @app.teardown_request
     def shutdown_session(exception=None):
+        print('Ran shutdown_session {}', db)
         db.session.remove()
 
 
