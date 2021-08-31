@@ -76,8 +76,8 @@ def apply_themes(app):
 
 def create_app(config, selenium=False):
     print('CREATE_APP starts Flask')
-    #app = Flask(__name__, static_folder='base/static')
-    app = Flask(__name__)
+    app = Flask(__name__, static_folder='base/static')
+    #app = Flask(__name__)
     print('CREATE_APP starts config')
     app.config.from_object(config)
     if selenium:
