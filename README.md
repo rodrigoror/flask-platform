@@ -8,22 +8,22 @@ Python teste
 
 ### How to install
 
-## Environment for Devs
+#### Environment for Devs
 
-### Linux
+##### Linux
 
 sudo apt-get install python3-venv # If needed
 python3 -m venv env
 
-### macOS
+##### macOS
 
     python3 -m venv env
 
-### Windows
+##### Windows
 
     python -m venv env
 
-### 1. python -m pip install flask
+#### 1. py -m pip install flask
 
 ### 2. pip install -r requirements.txt
 
