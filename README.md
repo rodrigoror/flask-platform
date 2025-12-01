@@ -31,7 +31,9 @@ python3 -m venv env
 
 ### End. Start all services
 
-    sudo docker-compose pull && sudo docker-compose build && sudo docker-compose up -d
+ docker-compose pull
+ docker-compose build 
+ sudo docker-compose up -d
 
 ### Complete tutorial with the requirements: https://code.visualstudio.com/docs/python/tutorial-flask
 
